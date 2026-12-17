@@ -453,12 +453,12 @@
     <text x="418" y="255" class="mono">
       <tspan class="k">Labs / Dev</tspan>
       <tspan x="512" class="dot">:</tspan>
-      <tspan x="526" class="v">OpenPLC, FUXA, Mosquitto, Docker</tspan>
+      <tspan x="526" class="v"> HomeLabs, SCADA, PCS7, PLCs </tspan>
     </text>
     <text x="418" y="275" class="mono">
       <tspan class="k">Tooling</tspan>
       <tspan x="512" class="dot">:</tspan>
-      <tspan x="526" class="v">Python, C, VMware, Windows, Linux (Debian)</tspan>
+      <tspan x="526" class="v">Python, C/C++, VMware/Vbox/HyperV, Windows/Windows Server, Linux(Debian)</tspan>
     </text>
 
     
