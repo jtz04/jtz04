@@ -6,7 +6,7 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-tozzo-055598299">
-    <img src="https://img.shields.io/badge/LinkedIn-07050c?style=for-the-badge&logo=linkedin&logoColor=00e5d9&labelColor=43205b" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0077b5?logo=data:image?style=for-the-badge&logo=linkedin&logoColor=00e5d9&labelColor=43205b" alt="LinkedIn"/>
   </a>
   <a href="mailto:tozzojoao@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-07050c?style=for-the-badge&logo=gmail&logoColor=00e5d9&labelColor=43205b" alt="Gmail"/>
@@ -14,7 +14,6 @@
   <a href="mailto:jtzz@proton.me">
     <img src="https://img.shields.io/badge/Proton-07050c?style=for-the-badge&logo=proton&logoColor=00e5d9&labelColor=43205b" alt="Proton"/>
   </a>
-  <!-- Opcional: adicione seu link do TryHackMe aqui -->
   <a href="https://tryhackme.com/">
     <img src="https://img.shields.io/badge/TryHackMe-07050c?style=for-the-badge&logo=tryhackme&logoColor=00e5d9&labelColor=43205b" alt="TryHackMe"/>
   </a>
