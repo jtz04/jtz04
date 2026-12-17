@@ -433,17 +433,12 @@
     <text x="418" y="155" class="mono">
       <tspan class="k">Focus</tspan>
       <tspan x="512" class="dot">:</tspan>
-      <tspan x="526" class="v">OT/ICS Sec, Red Team &amp; Pentest</tspan>
+      <tspan x="526" class="v">OT/ICS Sec, Ethical Hacking, Red Team &amp; Pentest</tspan>
     </text>
     <text x="418" y="175" class="mono">
       <tspan class="k">Ecosystem</tspan>
       <tspan x="512" class="dot">:</tspan>
       <tspan x="526" class="v">Siemens (TIA Portal, PCS 7)</tspan>
-    </text>
-    <text x="418" y="195" class="mono">
-      <tspan class="k">Visibility</tspan>
-      <tspan x="512" class="dot">:</tspan>
-      <tspan x="526" class="v">Claroty (CTD, xDome) | Cisco Net</tspan>
     </text>
     <text x="418" y="215" class="mono">
       <tspan class="k">Standards</tspan>
@@ -453,7 +448,7 @@
     <text x="418" y="235" class="mono">
       <tspan class="k">Protocols</tspan>
       <tspan x="512" class="dot">:</tspan>
-      <tspan x="526" class="v">Modbus/TCP, MQTT, S7comm, Profinet</tspan>
+      <tspan x="526" class="v">Modbus/TCP, MQTT, S7comm/S7comm+, Profinet</tspan>
     </text>
     <text x="418" y="255" class="mono">
       <tspan class="k">Labs / Dev</tspan>
@@ -463,7 +458,7 @@
     <text x="418" y="275" class="mono">
       <tspan class="k">Tooling</tspan>
       <tspan x="512" class="dot">:</tspan>
-      <tspan x="526" class="v">Python, Kali Linux, VMware</tspan>
+      <tspan x="526" class="v">Python, C, VMware, Windows, Linux (Debian)</tspan>
     </text>
 
     
