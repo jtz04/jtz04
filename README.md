@@ -5,11 +5,14 @@
 <br/>
 
 <div align="center">
-  <a href="https://linkedin.com/in/seu-perfil">
+  <a href="www.linkedin.com/in/joão-pedro-tozzo-055598299">
     <img src="https://img.shields.io/badge/LinkedIn-07050c?style=for-the-badge&logo=linkedin&logoColor=00e5d9&labelColor=43205b" alt="LinkedIn"/>
   </a>
-  <a href="mailto:seu-email@dominio.com">
-    <img src="https://img.shields.io/badge/Email-07050c?style=for-the-badge&logo=gmail&logoColor=00e5d9&labelColor=43205b" alt="Email"/>
+  <a href="mailto:tozzojoao@gmail.com">
+    <img src="https://img.shields.io/badge/Email-07050c?style=for-the-badge&logo=gmail&logoColor=00e5d9&labelColor=43205b" alt="Gmail"/>
+  </a>
+  <a href="mailto:jtzz@proton.me">
+    <img src="https://img.shields.io/badge/Email-07050c?style=for-the-badge&logo=gmail&logoColor=00e5d9&labelColor=43205b" alt="ProtonMail"/>
   </a>
   <img src="https://img.shields.io/badge/Focus-OT%20%2F%20ICS%20%26%20Red%20Team-00c9bf?style=for-the-badge&labelColor=43205b" alt="Focus"/>
   <img src="https://img.shields.io/badge/Standards-IEC%2062443%20%7C%20NIST%20800--82-00c9bf?style=for-the-badge&labelColor=43205b" alt="Standards"/>
