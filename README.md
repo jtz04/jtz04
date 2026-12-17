@@ -45,7 +45,7 @@ Estudante e profissional focado em **Cibersegurança Industrial (OT/ICS)** e **I
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-43205b?style=flat-square&logo=python&logoColor=00e5d9" alt="Python"/>
-  <img src="https://img.shields.io/badge/C-43205b?style=flat-square&logo=python&logoColor=00e5d9" alt="C"/>
+  <img src="https://img.shields.io/badge/-C/C++-43205b?style=flat-square&logo=c&logoColor=00e5d9" alt="C"/>
   <img src="https://img.shields.io/badge/Docker-43205b?style=flat-square&logo=docker&logoColor=00e5d9" alt="Docker"/>
   <img src="https://img.shields.io/badge/Linux%20%2F%20Debian-43205b?style=flat-square&logo=debian&logoColor=00e5d9" alt="Debian"/>
   <img src="https://img.shields.io/badge/Kali%20Linux-43205b?style=flat-square&logo=kalilinux&logoColor=00e5d9" alt="Kali"/>
