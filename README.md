@@ -24,23 +24,23 @@
 
 ### `> cat ./about.md`
 
-Estudante e profissional focado em **Cibersegurança Industrial (OT/ICS)** e **IIoT**, atuando na interseção entre engenharia de redes, defesa de ambientes críticos e transição para **Segurança Ofensiva (Red Team / Pentest OT)**.
+Student and practitioner focused on **Industrial Cybersecurity (OT/ICS)** and **IIoT**, working at the intersection of network engineering, critical infrastructure defense, and transitioning into **Offensive Security (Red Team / OT Pentesting)**.
 
-- **OT & Automação Industrial:** Vivência prática com ecossistema Siemens (**TIA Portal**, **PCS 7**), protocolos (**Modbus/TCP**, **MQTT**, **S7comm/S7comm+**, **Profinet**) e normas (**IEC 62443**, **NIST SP 800-82**).
-- **Redes & Infraestrutura:** Base sólida em TCP/IP, roteamento/switching, VLANs, firewalls, segmentação (Purdue Model), análise de pacotes e equipamentos **Cisco**.
-- **Desenvolvimento & Automação:** Construção de scripts de captura/análise de tráfego, emuladores, tooling de segurança e pipelines de ML com **Python**, **C/C++** e **Bash**.
-- **Prática Contínua & Pesquisa:** Desenvolvimento de um **IDS industrial multiprotocolo** (ML + edge computing), **home labs** virtualizados em Docker e prática ofensiva/defensiva via **TryHackMe**.
+- **OT & Industrial Automation:** Hands-on experience with the Siemens ecosystem (**TIA Portal**, **PCS 7**), industrial protocols (**Modbus/TCP**, **MQTT**, **S7comm/S7comm+**, **Profinet**), and standards (**IEC 62443**, **NIST SP 800-82**).
+- **Networking & Infrastructure:** Solid foundation in TCP/IP, routing & switching, VLANs, firewalls, network segmentation (Purdue Model), packet analysis, and **Cisco** equipment.
+- **Development & Automation:** Building traffic capture/analysis scripts, emulators, security tooling, and ML pipelines using **Python**, **C/C++**, and **Bash**.
+- **Continuous Practice & Research:** Developing a **multi-protocol industrial IDS** (ML + edge computing), self-hosted **home labs** in Docker, and offensive/defensive practice via **TryHackMe**.
 
 ---
 
 ### `> ls ./featured-projects`
 
-| Projeto | Descrição | Stack |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[IDS-OT](https://github.com/jtz04/IDS-OT)** *(em dev)* | Sistema de Detecção de Intrusão leve e multiprotocolo com Machine Learning voltado para computação de borda. | `Python` `ML` `Scapy` `Raspberry Pi` |
-| **[Industrial-Lab-Docker](https://github.com/jtz04/Industrial-Lab-Docker)** | Lab industrial virtualizado com CLPs, HMI/SCADA, broker MQTT, emulação de sensores e captura de tráfego em containers. | `Docker` `OpenPLC` `FUXA` `Mosquitto` `Python` |
-| **Striking-OT** *(em breve)* | Anotações, labs controlados, PoCs e metodologia de pentest para infraestrutura crítica, OT/ICS e IIoT. | `Kali Linux` `Modbus/TCP` `S7comm` |
-| **Solidifying-OT** *(em breve)* | Ferramentas, guias de hardening e topologias de referência para defesa de redes OT/ICS e IIoT. | `IEC 62443` `VLAN` `Firewalls` |
+| **[IDS-OT](https://github.com/jtz04/IDS-OT)** *(in dev)* | Lightweight, multi-protocol Intrusion Detection System powered by Machine Learning for edge computing. | `Python` `ML` `Scapy` `Raspberry Pi` |
+| **[Industrial-Lab-Docker](https://github.com/jtz04/Industrial-Lab-Docker)** | Virtualized industrial lab featuring PLCs, HMI/SCADA, an MQTT broker, sensor emulation, and traffic capture in containers. | `Docker` `OpenPLC` `FUXA` `Mosquitto` `Python` |
+| **Striking-OT** *(coming soon)* | Notes, controlled labs, PoCs, and pentesting methodology for critical infrastructure, OT/ICS, and IIoT. | `Kali Linux` `Modbus/TCP` `S7comm` |
+| **Solidifying-OT** *(coming soon)* | Tools, hardening guides, and reference topologies for securing OT/ICS and IIoT networks. | `IEC 62443` `VLAN` `Firewalls` |
 
 ---
 
