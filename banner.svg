@@ -470,9 +470,9 @@
       <tspan x="526" class="v">Multi-protocol OT IDS (ML + Edge)</tspan>
     </text>
     <text x="418" y="350" class="mono">
-      <tspan class="k">Target</tspan>
+      <tspan class="k">Goal</tspan>
       <tspan x="512" class="dot">:</tspan>
-      <tspan x="526" class="v">Raspberry Pi | Modbus &amp; MQTT</tspan>
+      <tspan x="526" class="v">Developing a OT IDS for my degree thesys in Control and Automation Engineer</tspan>
     </text>
 
     
@@ -486,7 +486,7 @@
     <text x="418" y="425" class="mono">
       <tspan class="k">LinkedIn</tspan>
       <tspan x="512" class="dot">:</tspan>
-      <tspan x="526" class="v">www.linkedin.com/in/joão-pedro-tozzo-055598299</tspan>
+      <tspan x="526" class="v">João-Pedro-Tozzo</tspan>
     </text>
 
     
