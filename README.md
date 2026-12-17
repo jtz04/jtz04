@@ -39,8 +39,8 @@ Student and practitioner focused on **Industrial Cybersecurity (OT/ICS)** and **
 | :--- | :--- | :--- |
 | **[IDS-OT](https://github.com/jtz04/IDS-OT)** *(in dev)* | Lightweight, multi-protocol Intrusion Detection System powered by Machine Learning for edge computing. | `Python` `ML` `Scapy` `Raspberry Pi` |
 | **[Industrial-Lab-Docker](https://github.com/jtz04/Industrial-Lab-Docker)** | Virtualized industrial lab featuring PLCs, HMI/SCADA, an MQTT broker, sensor emulation, and traffic capture in containers. | `Docker` `OpenPLC` `FUXA` `Mosquitto` `Python` |
-| **Striking-OT** *(coming soon)* | Notes, controlled labs, PoCs, and pentesting methodology for critical infrastructure, OT/ICS, and IIoT. | `Kali Linux` `Modbus/TCP` `S7comm` |
-| **Solidifying-OT** *(coming soon)* | Tools, hardening guides, and reference topologies for securing OT/ICS and IIoT networks. | `IEC 62443` `VLAN` `Firewalls` |
+| **Striking-OT** *(coming soon)* | Notes, controlled labs, PoCs, and pentesting methodology for critical infrastructure, OT/ICS, and IIoT. | `ATT&CK for ICS` `Exploit PoCs` `OT Pentesting` `Python` |
+| **Solidifying-OT** *(coming soon)* | Tools, hardening guides, and reference topologies for securing OT/ICS and IIoT networks. | `IEC 62443` `NIST 800-82` `Purdue Model` `Segmentation` `Hardening` |
 | **C5-OmniRF** *(in dev)* | Modular stacked-perfboard hardware hacking prototype based on **ESP32-C5** for multi-protocol wireless & RF security research (Wi-Fi 2.4/5 GHz, BLE, PMKID, Sub-GHz, RFID/NFC, LoRa), running firmwares like Bruce, Marauder & Ghost. | `ESP32-C5` `RF` `IoT` `NFC/RFID` `LoRa` |
 
 ---
