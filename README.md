@@ -6,7 +6,7 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-tozzo-055598299">
-    <img src="https://img.shields.io/badge/LinkedIn-07050c?style=for-the-badge&logo=linkedin&logoColor=00e5d9&labelColor=43205b" alt="LinkedIn"/>
+    <img src="./linkedin-badge.svg" alt="LinkedIn"/></a>
   </a>
   <a href="mailto:tozzojoao@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-07050c?style=for-the-badge&logo=gmail&logoColor=00e5d9&labelColor=43205b" alt="Gmail"/>
