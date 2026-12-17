@@ -41,6 +41,7 @@ Student and practitioner focused on **Industrial Cybersecurity (OT/ICS)** and **
 | **[Industrial-Lab-Docker](https://github.com/jtz04/Industrial-Lab-Docker)** | Virtualized industrial lab featuring PLCs, HMI/SCADA, an MQTT broker, sensor emulation, and traffic capture in containers. | `Docker` `OpenPLC` `FUXA` `Mosquitto` `Python` |
 | **Striking-OT** *(coming soon)* | Notes, controlled labs, PoCs, and pentesting methodology for critical infrastructure, OT/ICS, and IIoT. | `Kali Linux` `Modbus/TCP` `S7comm` |
 | **Solidifying-OT** *(coming soon)* | Tools, hardening guides, and reference topologies for securing OT/ICS and IIoT networks. | `IEC 62443` `VLAN` `Firewalls` |
+| **C5-OmniRF** *(in dev)* | Modular stacked-perfboard hardware hacking prototype based on **ESP32-C5** for multi-protocol wireless & RF security research (Wi-Fi 2.4/5 GHz, BLE, PMKID, Sub-GHz, RFID/NFC, LoRa), running firmwares like Bruce, Marauder & Ghost. | `ESP32-C5` `RF` `IoT` `NFC/RFID` `LoRa` |
 
 ---
 
@@ -71,3 +72,8 @@ practice   = Self-hosted Home Labs, TryHackMe
 focus      = Static & Dynamic Analysis, DLL Inspection, Protocol Internals (exploring)
 toolkit    = FLARE VM, Ghidra, x64dbg, HxD (entre outras)
 research   = Binary Analysis & Industrial Protocol Crypto (e.g., S7comm+)
+
+[hardware_hacking]
+platform   = ESP32-C5 (Stacked Perfboard Prototype)
+radios     = Wi-Fi (2.4/5 GHz), BLE, Sub-GHz, RFID/NFC, LoRa
+focus      = Wireless Auditing, PMKID, RF & IoT Security (studying)
