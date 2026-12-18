@@ -412,10 +412,10 @@
 
     <text x="418" y="452" class="mono">
       <tspan class="k">Repos</tspan><tspan x="490" class="dot">:</tspan><tspan x="504" class="v">6</tspan>
-      <tspan x="656" class="k">Stars</tspan><tspan x="738" class="dot">:</tspan><tspan x="752" class="v">3</tspan>
+      <tspan x="656" class="k">Stars</tspan><tspan x="738" class="dot">:</tspan><tspan x="752" class="v">5</tspan>
     </text>
     <text x="418" y="471" class="mono">
-      <tspan class="k">Commits</tspan><tspan x="490" class="dot">:</tspan><tspan x="504" class="v">59</tspan>
+      <tspan class="k">Commits</tspan><tspan x="490" class="dot">:</tspan><tspan x="504" class="v">63</tspan>
       <tspan x="656" class="k">Followers</tspan><tspan x="738" class="dot">:</tspan><tspan x="752" class="v">2</tspan>
     </text>
   </g>
